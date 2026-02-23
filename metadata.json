@@ -1,0 +1,5 @@
+{
+  "name": "Crazy Guandan (掼蛋)",
+  "description": "A professional-grade implementation of the popular Chinese card game Guandan, featuring complex hand evaluation, wild cards, and tribute mechanics.",
+  "requestFramePermissions": []
+}
